@@ -1,0 +1,26 @@
+# seeds.txt — one URL per line, lines starting with # are ignored
+# Add your own seed URLs here. The crawler will start from all of these.
+
+# Open directory indexes
+https://the-eye.eu/public/
+https://archive.org/
+https://ftp.gnu.org/
+https://mirrors.kernel.org/
+
+# Government / open data portals
+https://data.gov/
+https://opendata.un.org/
+https://data.worldbank.org/
+
+# PNG-specific
+https://www.ncc.gov.pg/
+https://statistics.gov.pg/
+https://www.datapng.info/
+
+# Academic / document repositories
+https://docslib.org/
+https://ssrn.com/
+https://www.academia.edu/
+
+# Add your own target domains below:
+# https://example.com/documents/
